@@ -44,13 +44,13 @@ The analysis couples isentropic flow relations, Reynolds-number similarity, and 
 
 The operating point corresponding to the maximum feasible scale lies at the highest-flow, lowest-pressure-ratio end of the compressor's measured characteristic curve.
 
-![Compressor Characteristic Map](images/compressor_map.png)
+![Compressor Characteristic Map](compressor_map.png)
 
 ### Sensitivity of Test-Section Pressure to Scale
 
 Static pressure at the test section decreases as scale increases; the feasible region is bounded above by the 200 kPa structural limit.
 
-![Sensitivity Analysis](images/sensitivity_plot.png)
+![Sensitivity Analysis](sensitivity_plot.png)
 
 ## 🔬 Methodology
 
